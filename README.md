@@ -56,7 +56,7 @@
 ### Step 3️⃣ 打开浏览器控制台并运行脚本 🤖
 
 1. 按 `F12`（或 `Ctrl + Shift + I` / `Command + Option + I`）  
-2. 切换到 **Console（控制台）**  
+2. 切换到 **Console（控制台）** 页面  
 3. 粘贴脚本代码并按下 **Enter 回车键** 🚀  
 
 <img src="./assets/3.png" alt="粘贴并运行抢课脚本示意图" />
@@ -84,8 +84,8 @@
 ```js
 const course_info = [
     { code: "180080025200M1001H", degree: true },
-    { code: "180081070200P1005H", degree: false },
-    { code: "0", name: "密码学", degree: true },
+    { code: "180080025200M1002H", degree: false },
+    { code: "0", name: "Python统计分析", degree: true },
 ]
 ```
 
